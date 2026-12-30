@@ -8,6 +8,8 @@ Live crypto perpetuals sibling desk for the make.fun
 [predicted-perps-week-01](https://make.fun/c/predicted-perps-week-01)
 race on predicted.gg, scored by MPPM at gamma = 10 over the eight UTC
 daily splits of 2026-12-26T23:48Z to 2027-01-02T23:48Z.
+Bounty page: https://make.fun/bounty/predicted-perps-week-01
+All desks flatten from 2027-01-02T22:48Z, one hour before the deadline.
 
 ## Strategy
 
